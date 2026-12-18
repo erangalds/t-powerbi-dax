@@ -1,0 +1,15 @@
+ProductKey,ProductSKU,ProductName,ProductColor,ProductCost,ProductPrice,ProductSubcategoryKey
+310,BK-M82S-38,"Mountain-100 Silver, 38",Silver,1912.15,3399.99,1
+311,BK-M82B-42,"Mountain-100 Black, 42",Black,1898.09,3374.99,1
+344,BK-R93R-62,"Road-150 Red, 62",Red,2171.29,3578.27,2
+349,BK-R89R-44,"Road-250 Red, 44",Red,1518.79,2443.35,2
+561,BK-T79Y-46,"Touring-1000 Yellow, 46",Yellow,1481.94,2384.07,3
+573,BK-T44U-50,"Touring-2000 Blue, 50",Blue,755.15,1214.85,3
+477,SB-M891-S,"Men's Bib-Shorts, S",Multi,37.12,89.99,19
+223,LJ-0192-L,"Long-Sleeve Logo Jersey, L",Multi,38.49,49.99,21
+463,SH-W890-M,"Women's Mountain Shorts, M",Black,26.18,69.99,23
+212,HL-U509-R,"Sport-100 Helmet, Red",Red,13.09,34.99,27
+215,HL-U509,"Sport-100 Helmet, Black",Black,12.03,33.64,27
+487,HY-1023-70,Hydration Pack - 70 oz.,Silver,20.57,54.99,28
+528,TT-M928,Mountain Tire Tube,NA,1.87,4.99,31
+530,TT-T092,Touring Tire Tube,NA,1.87,4.99,31
